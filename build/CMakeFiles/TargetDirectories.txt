@@ -1,0 +1,3 @@
+C:/Users/USER/Documents/ccomp 2/proyecto/proyecto/build/CMakeFiles/tienda.dir
+C:/Users/USER/Documents/ccomp 2/proyecto/proyecto/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/USER/Documents/ccomp 2/proyecto/proyecto/build/CMakeFiles/ZERO_CHECK.dir
